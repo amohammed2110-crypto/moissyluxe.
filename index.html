@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Moissy Luxe — Custom Iced Watches</title>
+  <style>
+    :root { --bg:#0b0b0f; --card:#141420; --text:#f4f4f7; --muted:#b8b8c6; --line:#2a2a3a; }
+    body{ margin:0; font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial; background:var(--bg); color:var(--text);}
+    header{ padding:28px 18px; border-bottom:1px solid var(--line); }
+    .wrap{ max-width:1100px; margin:0 auto; }
+    .brand{ display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap; }
+    .brand h1{ margin:0; font-size:22px; letter-spacing:.4px; }
+    .brand .cta a{ display:inline-block; padding:10px 14px; border:1px solid var(--line); border-radius:10px; color:var(--text); text-decoration:none; }
+    .sub{ margin:10px 0 0; color:var(--muted); line-height:1.4; }
+    .badge{ display:inline-block; padding:6px 10px; border:1px solid var(--line); border-radius:999px; color:var(--muted); font-size:12px; margin-top:12px; }
+    main{ padding:22px 18px 34px; }
+    .grid{ display:grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap:14px; }
+    @media (max-width: 900px){ .grid{ grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 620px){ .grid{ grid-template-columns: 1fr; } }
+    .card{ background:var(--card); border:1px solid var(--line); border-radius:16px; overflow:hidden; }
+    .img{ width:100%; aspect-ratio: 4/3; background:#0f0f18; display:flex; align-items:center; justify-content:center; }
+    .img img{ width:100%; height:100%; object-fit:cover; display:block; }
+    .content{ padding:14px; }
+    .title{ display:flex; align-items:flex-start; justify-content:space-between; gap:10px; }
+    .title h3{ margin:0; font-size:16px; }
+    .price{ font-weight:700; }
+    .meta{ margin:8px 0 0; color:var(--muted); font-size:13px; line-height:1.35; }
+    .tags{ margin-top:10px; display:flex; gap:8px; flex-wrap:wrap; }
+    .tag{ font-size:12px; color:var(--muted); border:1px solid var(--line); padding:5px 9px; border-radius:999px; }
+    .actions{ margin-top:12px; display:flex; gap:10px; flex-wrap:wrap; }
+    .btn{ padding:10px 12px; border-radius:10px; border:1px solid var(--line); text-decoration:none; color:var(--text); display:inline-block;}
+    .btn.primary{ background:#1b1b2a; }
+    footer{ border-top:1px solid var(--line); padding:18px; color:var(--muted); }
+    .small{ font-size:12px; line-height:1.5; }
+    .legal{ margin-top:10px; padding:12px; border:1px solid var(--line); border-radius:12px; background:#10101a; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="brand">
+        <h1>Moissy Luxe — Custom Iced Watches</h1>
+        <div class="cta">
+          <!-- Replace with your IG/WhatsApp -->
+          <a href="https://instagram.com/" target="_blank" rel="noreferrer">DM to Order</a>
+        </div>
+      </div>
+      <p class="sub">
+        Affordable, high-shine watches with a luxury-inspired look. Local pickup available (DFW) + shipping options.
+      </p>
+      <div class="badge">Not affiliated with any luxury brand • No brand trademarks used</div>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap">
+      <div class="grid">
+
+        <!-- 1 -->
+        <div class="card">
+          <div class="img">
+            <img src="images/royal-oak-iced-arabic.jpg" alt="Iced Arabic Dial — Royal Oak style">
+          </div>
+          <div class="content">
+            <div class="title">
+              <h3>Iced Arabic Dial — Royal Oak–Style</h3>
+              <div class="price">$499</div>
+            </div>
+            <div class="meta">
+              Custom iced finish • Arabic numerals • Great daily flex piece.
+            </div>
+            <div class="tags">
+              <span class="tag">Royal Oak–Style</span><span class="tag">Iced</span><span class="tag">Unisex</span>
+            </div>
+            <div class="actions">
+              <a class="btn primary" href="https://instagram.com/" target="_blank" rel="noreferrer">DM “Arabic Oak”</a>
+              <a class="btn" href="#policies">Policies</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2 -->
+        <div class="card">
+          <div class="img">
+            <img src="images/datejust-iced-gold.jpg" alt="Iced Gold — Datejust style">
+          </div>
+          <div class="content">
+            <div class="title">
+              <h3>Iced Gold — Datejust–Style</h3>
+              <div class="price">$449</div>
+            </div>
+            <div class="meta">
+              Gold-tone finish • Iced bracelet • Classic look.
+            </div>
+            <div class="tags">
+              <span class="tag">Datejust–Style</span><span class="tag">Gold Tone</span><span class="tag">Iced</span>
+            </div>
+            <div class="actions">
+              <a class="btn primary" href="https://instagram.com/" target="_blank" rel="noreferrer">DM “Gold DJ”</a>
+              <a class="btn" href="#policies">Policies</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3 -->
+        <div class="card">
+          <div class="img">
+            <img src="images/santos-iced-silver.jpg" alt="Iced Square — Santos style">
+          </div>
+          <div class="content">
+            <div class="title">
+              <h3>Iced Square — Santos–Style</h3>
+              <div class="price">$479</div>
+            </div>
+            <div class="meta">
+              Square case • Clean dial • One of the best sellers.
+            </div>
+            <div class="tags">
+              <span class="tag">Santos–Style</span><span class="tag">Square</span><span class="tag">Iced</span>
+            </div>
+            <div class="actions">
+              <a class="btn primary" href="https://instagram.com/" target="_blank" rel="noreferrer">DM “Square”</a>
+              <a class="btn" href="#policies">Policies</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4 -->
+        <div class="card">
+          <div class="img">
+            <img src="images/roman-dial-iced.jpg" alt="Roman Dial — iced">
+          </div>
+          <div class="content">
+            <div class="title">
+              <h3>Roman Dial — Iced Classic</h3>
+              <div class="price">$399</div>
+            </div>
+            <div class="meta">
+              Roman numerals • Bright sparkle • Budget-friendly.
+            </div>
+            <div class="tags">
+              <span class="tag">Classic</span><span class="tag">Iced</span><span class="tag">Everyday</span>
+            </div>
+            <div class="actions">
+              <a class="btn primary" href="https://instagram.com/" target="_blank" rel="noreferrer">DM “Roman”</a>
+              <a class="btn" href="#policies">Policies</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 5 -->
+        <div class="card">
+          <div class="img">
+            <img src="images/red-dial-iced.jpg" alt="Red dial iced watch">
+          </div>
+          <div class="content">
+            <div class="title">
+              <h3>Red Dial Statement — Iced</h3>
+              <div class="price">$429</div>
+            </div>
+            <div class="meta">
+              Red dial pop • Heavy shine • Great for photos.
+            </div>
+            <div class="tags">
+              <span class="tag">Statement</span><span class="tag">Iced</span><span class="tag">Giftable</span>
+            </div>
+            <div class="actions">
+              <a class="btn primary" href="https://instagram.com/" target="_blank" rel="noreferrer">DM “Red Dial”</a>
+              <a class="btn" href="#policies">Policies</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 6 -->
+        <div class="card">
+          <div class="img">
+            <img src="images/fully-iced-silver.jpg" alt="Fully iced silver watch">
+          </div>
+          <div class="content">
+            <div class="title">
+              <h3>Fully Iced Silver — Premium Shine</h3>
+              <div class="price">$549</div>
+            </div>
+            <div class="meta">
+              Full iced look • Premium feel • Best sparkle in person.
+            </div>
+            <div class="tags">
+              <span class="tag">Premium</span><span class="tag">Fully Iced</span><span class="tag">Unisex</span>
+            </div>
+            <div class="actions">
+              <a class="btn primary" href="https://instagram.com/" target="_blank" rel="noreferrer">DM “Premium”</a>
+              <a class="btn" href="#policies">Policies</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <section id="policies" style="margin-top:18px;">
+        <div class="legal">
+          <h3 style="margin:0 0 8px;">Policies & Authenticity</h3>
+          <div class="small">
+            • These are <b>custom / luxury-inspired</b> watches and are <b>not affiliated</b> with Audemars Piguet, Rolex, Cartier, or any other luxury brand.<br/>
+            • No brand warranties, boxes, or papers. Please review photos/videos before purchase.<br/>
+            • Local pickup (DFW) or shipping available. All sales final once delivered unless item arrives damaged.<br/>
+            • Want a sparkle video? DM us and we’ll send a close-up.
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap small">
+      © <span id="y"></span> Moissy Luxe • Contact: <a href="mailto:amohammed2110@gmail.com" style="color:#f4f4f7;">amohammed2110@gmail.com</a>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("y").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
